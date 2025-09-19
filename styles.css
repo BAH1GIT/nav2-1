@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: aliceblue;
+}
+
+body {
+    height: 100vh;
+    background-image: url(image/pexels-fthdgrl-10612413.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+header {
+    position: relative;
+    padding: 0 2rem;
+    background: rgba(0, 0, 0, 0.52);
+    /* backdrop-filter: blur(1px); */
+
+}
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    height: 60px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #63c7b2;
+    cursor: pointer;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    outline: none;
+    /* transition: transform 0.3s ease-out; */
+}
+
+a:hover {
+    background-color: #63c7b2;
+    border: 2px solid #fff;
+    color: #120d31;
+}
+
+
+.burger {
+    cursor: pointer;
+    color: white;
+    font-size: 1.5rem;
+    display: none;
+
+}
+
+.button {
+    display: flex;
+    gap: 15px;
+    /* width: unset; */
+}
+
+.action-button {
+    background-color: #63c7b2;
+    color: #120d31;
+    border: 1px solid #63c7b2;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    outline: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.action-button:hover {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.pro {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    /* margin-bottom: 15px; */
+}
+
+.pro:hover {
+    background-color: #fff;
+    color: #120d31;
+}
+
+
+
+.divider {
+    height: 1px;
+    width: 80%;
+    background-color: #fff;
+    margin-left: auto;
+    margin-right: auto;
+    display: none;
+}
+
+@media(max-width: 850px) {
+    .burger {
+        display: block;
+    }
+
+    .divider {
+        display: block;
+    }
+
+    .links {
+        position: absolute;
+        right: 1rem;
+        top: 60px;
+        width: 200px;
+        height: 0px;
+        gap: 15px;
+        background: rgba(0, 0, 0, 0.52);
+        flex-direction: column;
+        justify-content: start;
+        border-top: 1px solid #000;
+        overflow: hidden;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        transition: height 0.2s cubic-bezier(0.175, 0.285, 0.12, 1.175);
+    }
+    .open {
+    height: 350px;
+}
+
+    .button {
+        flex-direction: column;
+    }
+
+}
+
+@media(max-width:576px) {
+    .links {
+        left: 1rem;
+        right: 1rem;
+        width: unset;
+    }
+}
